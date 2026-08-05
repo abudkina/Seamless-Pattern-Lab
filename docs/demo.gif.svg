@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <pattern id="tile" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="#f3ebe0"/>
+      <circle cx="40" cy="40" r="18" fill="#e36a3f">
+        <animate attributeName="r" values="12;22;12" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="10" fill="#2f6f6a"/>
+      <circle cx="80" cy="0" r="10" fill="#2f6f6a"/>
+      <circle cx="0" cy="80" r="10" fill="#2f6f6a"/>
+      <circle cx="80" cy="80" r="10" fill="#2f6f6a"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#0f1c24"/>
+  <text x="32" y="48" fill="#f3ebe0" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">Seamless Pattern Lab</text>
+  <text x="32" y="78" fill="#d7e3de" font-family="Segoe UI, sans-serif" font-size="14">82>9 15AH>2=K9 ?>2B>@</text>
+  <rect x="32" y="100" width="576" height="220" rx="18" fill="url(#tile)"/>
+  <rect x="32" y="100" width="576" height="220" rx="18" fill="none" stroke="rgba(243,235,224,0.35)"/>
+</svg>
