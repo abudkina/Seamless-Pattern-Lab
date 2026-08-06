@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Рисовалка бесшовных текстур для мерч-дизайнеров и текстильщиков",
+  "homepage": "https://abudkina.github.io/Seamless-Pattern-Lab/",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
@@ -17,6 +18,7 @@
   "devDependencies": {
     "@playwright/test": "^1.62.1",
     "@vitest/coverage-v8": "^4.1.10",
+    "gh-pages": "^6.3.0",
     "happy-dom": "^20.11.1",
     "jsdom": "^30.0.1",
     "lighthouse": "^13.4.1",

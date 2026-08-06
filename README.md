@@ -29,6 +29,10 @@
 | --- | --- |
 | ![desktop](docs/screenshots/editor-desktop.png) | ![mobile](docs/screenshots/editor-mobile-320.png) |
 
+## Онлайн-демо
+
+https://abudkina.github.io/Seamless-Pattern-Lab/
+
 ## Быстрый старт
 
 ```bash
